@@ -3,9 +3,9 @@ import mysql from "mysql2";
 // 2. Configurar el Pool de Conexiones
 const pool = mysql.createPool({
   host: "localhost",
-  user: "root",
-  password: "admin1234",
-  database: "medicosdb",
+  user: "tu usuario",
+  password: "tu contraseña",
+  database: "tu base de datos",
 });
 
 // 3. Obtener la interfaz de Promesas (async/await)
